@@ -85,4 +85,55 @@ body {
 .days a:focus {
   background: #38bdf8;
   color: #0f172a;
+}.schedule {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.day-card {
+  flex: 1 1 220px;
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.day-card h2 {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+  color: #0f172a;
+}
+
+.lessons {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lessons li {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  padding: 8px 10px;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.time {
+  flex: 0 0 3.5rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: #0369a1;
+}
+
+.notes {
+  margin-top: 28px;
+  padding: 16px;
+  background: #fff7ed;
+  border-radius: 12px;
+  border: 1px solid #fdba74;
 }
