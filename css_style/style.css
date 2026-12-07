@@ -1,0 +1,27 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+  line-height: 1.45;
+  color: #1e293b;
+  background: #f1f5f9;
+
+  /* страница = колонка: шапка → main → подвал */
+  display: flex;
+  flex-direction: column;
+}
+
+.site-main {
+  /* main забирает свободное место — footer уезжает вниз */
+  flex: 1;
+  padding: 24px 20px;
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+}
