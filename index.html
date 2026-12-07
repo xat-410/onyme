@@ -16,28 +16,49 @@
       </nav>
     </header>
 
-<main class="site-main" id="schedule">
-  <h1>Неделя 1–7 декабря</h1>
-  <p class="lead">Макет на Flex: шапка, навигация, основной блок, подвал.</p>
+<section class="schedule" aria-label="Расписание пар">
+  <article class="day-card" id="mon">
+    <h2>Понедельник</h2>
+    <ul class="lessons">
+      <li><span class="time">09:00</span> Алгоритмизация</li>
+      <li><span class="time">10:45</span> Английский язык</li>
+      <li><span class="time">12:30</span> Физкультура</li>
+    </ul>
+  </article>
 
-  <nav class="days" aria-label="Дни недели">
-    <a href="#mon">Пн</a>
-    <a href="#tue">Вт</a>
-    <a href="#wed">Ср</a>
-    <a href="#thu">Чт</a>
-    <a href="#fri">Пт</a>
-  </nav>
+  <article class="day-card" id="tue">
+    <h2>Вторник</h2>
+    <ul class="lessons">
+      <li><span class="time">09:00</span> Базы данных</li>
+      <li><span class="time">10:45</span> Веб-вёрстка</li>
+    </ul>
+  </article>
 
-  <section class="schedule" aria-label="Расписание пар">
-    <!-- карточки дней добавим на следующем шаге -->
-  </section>
+  <article class="day-card" id="wed">
+    <h2>Среда</h2>
+    <ul class="lessons">
+      <li><span class="time">09:00</span> Математика</li>
+      <li><span class="time">10:45</span> Операционные системы</li>
+      <li><span class="time">12:30</span> Проектная деятельность</li>
+    </ul>
+  </article>
 
-  <section id="notes" class="notes">
-    <h2>Заметки</h2>
-    <p>Не забыть: сдать скрин <code>git log --oneline</code>.</p>
-  </section>
-</main>
+  <article class="day-card" id="thu">
+    <h2>Четверг</h2>
+    <ul class="lessons">
+      <li><span class="time">09:00</span> Git и командная работа</li>
+      <li><span class="time">10:45</span> Веб-вёрстка (лаба)</li>
+    </ul>
+  </article>
 
+  <article class="day-card" id="fri">
+    <h2>Пятница</h2>
+    <ul class="lessons">
+      <li><span class="time">09:00</span> История</li>
+      <li><span class="time">10:45</span> Консультация</li>
+    </ul>
+  </article>
+</section>
     <footer class="site-footer" id="contacts">
       <p>Иван Иванов · группа П-21 · 2026/2027</p>
     </footer>
