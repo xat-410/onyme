@@ -56,4 +56,33 @@ body {
 .site-nav a:focus {
   color: #38bdf8;
   text-decoration: underline;
+}.lead {
+  margin-top: 0;
+  color: #475569;
+}
+
+.days {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0;
+}
+
+.days a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #e2e8f0;
+  color: #0f172a;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.days a:hover,
+.days a:focus {
+  background: #38bdf8;
+  color: #0f172a;
 }

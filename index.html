@@ -16,10 +16,27 @@
       </nav>
     </header>
 
-    <main class="site-main" id="schedule">
-      <h1>Неделя 1–7 декабря</h1>
-      <p>Макет на Flex: шапка, навигация, основной блок, подвал.</p>
-    </main>
+<main class="site-main" id="schedule">
+  <h1>Неделя 1–7 декабря</h1>
+  <p class="lead">Макет на Flex: шапка, навигация, основной блок, подвал.</p>
+
+  <nav class="days" aria-label="Дни недели">
+    <a href="#mon">Пн</a>
+    <a href="#tue">Вт</a>
+    <a href="#wed">Ср</a>
+    <a href="#thu">Чт</a>
+    <a href="#fri">Пт</a>
+  </nav>
+
+  <section class="schedule" aria-label="Расписание пар">
+    <!-- карточки дней добавим на следующем шаге -->
+  </section>
+
+  <section id="notes" class="notes">
+    <h2>Заметки</h2>
+    <p>Не забыть: сдать скрин <code>git log --oneline</code>.</p>
+  </section>
+</main>
 
     <footer class="site-footer" id="contacts">
       <p>Иван Иванов · группа П-21 · 2026/2027</p>
